@@ -1,7 +1,7 @@
 const counter = document.querySelector("#visitorCounter");
 const previousVisits = Number(localStorage.getItem("leoVisits") || "0") + 1;
 localStorage.setItem("leoVisits", String(previousVisits));
-counter.textContent = String(1024 + previousVisits).padStart(6, "0");
+counter.textContent = String(previousVisits).padStart(6, "0");
 
 const boopButton = document.querySelector("#boopButton");
 const boopCount = document.querySelector("#boopCount");
